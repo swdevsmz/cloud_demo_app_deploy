@@ -40,8 +40,7 @@ out/
 
 # Tool specific (Agent/MCP)
 markers.json
-mcp.json
 versions.json
 
 # Utility (Might contain secrets if modified)
-setup_aws_env.bat
+# setup_aws_env.bat
