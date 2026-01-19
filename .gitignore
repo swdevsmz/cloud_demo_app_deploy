@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# CDK
+cdk.out/
+**/cdk.out/
+.cdk.staging/
+**/.cdk.staging/
+
+# Logs
+*.log
+*_log.txt
+**/*.log
+**/*_log.txt
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store
+
+# Build artifacts
+dist/
+**/dist/
+build/
+**/build/
+out/
+**/out/
+
+# Tool specific (Agent/MCP)
+markers.json
+mcp.json
+versions.json
+
+# Utility (Might contain secrets if modified)
+setup_aws_env.bat
